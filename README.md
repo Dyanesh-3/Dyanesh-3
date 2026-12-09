@@ -1,21 +1,18 @@
-# Hi, I'm Dyanesh
+# Hi, I'm Dyanesh 👋
 
-Full-stack developer building practical web applications and data-driven tools.
+Full-stack developer building reliable web applications, developer tools, and data-driven products.
 
-I enjoy turning product requirements into maintainable software with clear APIs, secure authentication, and useful user experiences.
+I focus on turning practical requirements into maintainable software with clear APIs, automated tests, and production-minded documentation.
 
-## What I build
+## Featured projects
 
-- Full-stack applications with React, Node.js, Express, and MongoDB
-- Booking, dashboard, and role-based access-control workflows
-- Data analysis projects with Python, SQL, notebooks, and Power BI
-- Algorithm practice in C++ through structured problem solving
+### [RepoRadar](https://github.com/Dyanesh-3/reporadar)
 
-## Featured work
+A local-first Python CLI that measures repository health across documentation, testing, automation, packaging, and maintenance. Includes explainable scoring, JSON and standalone HTML reports, strict type checking, a tested package API, and GitHub Actions CI.
 
 ### [Hotel Booking Platform](https://github.com/Dyanesh-3/Hotel-Booking)
 
-Production-style booking platform with customer, hotel-owner, and administrator workflows. Includes role-based authorization, availability validation, booking management, Stripe payments, Cloudinary uploads, email notifications, Docker support, and a MongoDB-backed API.
+Production-style booking platform with customer, hotel-owner, and administrator workflows. Includes role-based authorization, availability validation, booking management, Stripe payments, Cloudinary uploads, email notifications, and Docker support.
 
 ### [Banking Customer Analytics](https://github.com/Dyanesh-3/Banking-Customer-Analysis)
 
@@ -25,19 +22,19 @@ End-to-end analytics project covering data cleaning, exploratory analysis, custo
 
 Structured algorithm practice organized by topic and problem, with solutions synchronized from NeetCode.
 
-## Current focus
+## Engineering focus
 
-- TypeScript for safer full-stack development
-- Automated testing and continuous integration
-- Backend API design, security, and deployment
-- Meaningful open-source contributions
+- Python tooling, CLI design, packaging, and type-safe APIs
+- React, Node.js, Express, MongoDB, and full-stack workflows
+- Automated testing, GitHub Actions, Docker, and secure backend design
+- SQL, data analysis, dashboards, and actionable business insights
 
 ## Tech
 
-`JavaScript` `React` `Node.js` `Express` `MongoDB` `Python` `SQL` `C++` `Docker` `GitHub Actions`
+`Python` `JavaScript` `TypeScript` `React` `Node.js` `Express` `MongoDB` `SQL` `Docker` `GitHub Actions`
 
 ## Connect
 
 - GitHub: [@Dyanesh-3](https://github.com/Dyanesh-3)
 
-I am open to collaborating on useful developer tools, web applications, and beginner-friendly open-source projects.
+I am open to collaborating on useful developer tools, backend systems, and data-driven applications.
